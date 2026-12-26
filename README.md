@@ -8,7 +8,7 @@
 <img src="assets/profile-header.svg" alt="Araz Shirafkan — Founder, Software Engineer and Product Architect" width="100%" />
 
 <p>
-  <strong>Founder &amp; Product Engineer</strong><br/>
+  <strong>Founder &amp; Product Builder</strong><br/>
   Designing and building useful software products, from system architecture to the details people use.
 </p>
 
