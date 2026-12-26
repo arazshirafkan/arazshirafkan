@@ -94,6 +94,19 @@ I choose tools based on the product's needs, not because a technology is fashion
 - **Honest release status.** Implemented, tested, deployed, and independently accepted are different milestones.
 - **Sustainable engineering.** Prefer open standards and affordable infrastructure without blocking future migration.
 
+## Connect
+
+I'm open to thoughtful conversations about product building, software engineering, architecture, and potential collaborations.
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-Arazshirafkan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Arazshirafkan@gmail.com)
+[![X](https://img.shields.io/badge/X-%40Arazshirafkan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Arazshirafkan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arazshirafkan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Arazshirafkan/)
+[![GitHub](https://img.shields.io/badge/GitHub-arazshirafkan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arazshirafkan)
+
+</div>
+
 ## Explore
 
 The best way to evaluate my work is to inspect the repositories: source code, tests, CI workflows, architecture notes, known limitations, and release checklists.
