@@ -1,38 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Araz Shirafkan | Founder and Software Engineer</title>
-  <desc id="desc">A dark technology-inspired banner with animated cyan and violet gradients, orbiting nodes, and the Wanger ecosystem identity.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080d1b"/><stop offset=".55" stop-color="#101b32"/><stop offset="1" stop-color="#17102d"/>
-      <animate attributeName="x1" values="0;1;0" dur="14s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#8b5cf6;#22d3ee" dur="8s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#8b5cf6"><animate attributeName="stop-color" values="#8b5cf6;#22d3ee;#8b5cf6" dur="8s" repeatCount="indefinite"/></stop>
-    </linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8ba3c7" stroke-opacity=".10" stroke-width="1"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-  <circle cx="1030" cy="70" r="155" fill="#6d5dfc" opacity=".10"><animate attributeName="r" values="145;170;145" dur="9s" repeatCount="indefinite"/></circle>
-  <circle cx="1110" cy="300" r="190" fill="#22d3ee" opacity=".08"><animate attributeName="r" values="190;160;190" dur="11s" repeatCount="indefinite"/></circle>
-  <g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".65">
-    <path d="M850 65L970 125L1090 70L1140 190L1020 260L900 210Z"/>
-    <path d="M970 125L1020 260M1090 70L1020 260M850 65L900 210"/>
-  </g>
-  <g fill="#22d3ee" filter="url(#glow)">
-    <circle cx="850" cy="65" r="4"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="970" cy="125" r="5"><animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="1090" cy="70" r="4"><animate attributeName="opacity" values=".4;1;.4" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="1140" cy="190" r="5"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="1020" cy="260" r="4"><animate attributeName="opacity" values=".4;1;.4" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="900" cy="210" r="4"><animate attributeName="opacity" values="1;.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
-  </g>
-  <rect x="64" y="58" width="5" height="236" rx="3" fill="url(#accent)"/>
-  <text x="94" y="112" fill="#91a4c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="5">INDEPENDENT BUILDER · WANGER ECOSYSTEM</text>
-  <text x="90" y="190" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="1">ARAZ SHIRAFKAN</text>
-  <text x="94" y="235" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="25">Founder  <tspan fill="#22d3ee">/</tspan>  Software Engineer  <tspan fill="#22d3ee">/</tspan>  Product Architect</text>
-  <text x="96" y="284" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">BUILDING USEFUL SYSTEMS, NOT JUST SHIPPING CODE.</text>
-  <path d="M94 310H560" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Araz Shirafkan | Founder, Software Engineer, Product Architect</title>
+<desc id="desc">Premium animated dark technology banner with flowing aurora, scanning light, orbiting particles, a connected network and a glowing identity mark.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".52" stop-color="#101a35"/><stop offset="1" stop-color="#160d2b"/></linearGradient>
+ <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".48" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9fb4d8" stroke-opacity=".075"/></pattern>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+ <clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="420" fill="url(#bg)"/><rect width="1200" height="420" fill="url(#grid)"/>
+ <ellipse cx="990" cy="90" rx="300" ry="180" fill="url(#halo)"><animate attributeName="cx" values="930;1040;930" dur="13s" repeatCount="indefinite"/></ellipse>
+ <ellipse cx="1080" cy="390" rx="280" ry="170" fill="#8b5cf6" opacity=".10" filter="url(#soft)"><animate attributeName="cy" values="360;410;360" dur="11s" repeatCount="indefinite"/></ellipse>
+ <path d="M-30 330 C180 230 280 410 500 300 S850 210 1230 300" fill="none" stroke="url(#aurora)" stroke-width="2" opacity=".25"><animate attributeName="d" values="M-30 330 C180 230 280 410 500 300 S850 210 1230 300;M-30 290 C180 390 280 220 500 330 S850 390 1230 250;M-30 330 C180 230 280 410 500 300 S850 210 1230 300" dur="18s" repeatCount="indefinite"/></path>
+ <g opacity=".55" fill="none" stroke="url(#aurora)">
+  <path d="M820 70L960 125L1090 58L1150 180L1040 290L900 235Z" stroke-width="1.5"/>
+  <path d="M960 125L1040 290M1090 58L1040 290M820 70L900 235M900 235L1150 180" stroke-opacity=".45"/>
+  <circle cx="985" cy="180" r="115" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 985 180" to="360 985 180" dur="38s" repeatCount="indefinite"/></circle>
+  <circle cx="985" cy="180" r="150" stroke-dasharray="1 13" opacity=".55"><animateTransform attributeName="transform" type="rotate" from="360 985 180" to="0 985 180" dur="52s" repeatCount="indefinite"/></circle>
+ </g>
+ <g fill="#67e8f9" filter="url(#glow)">
+  <circle cx="820" cy="70" r="3"><animate attributeName="r" values="2;5;2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="960" cy="125" r="5"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1090" cy="58" r="3"><animate attributeName="r" values="2;4;2" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="180" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="1040" cy="290" r="5"><animate attributeName="r" values="3;6;3" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="235" r="3"><animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/></circle>
+ </g>
+ <g fill="#c4b5fd" opacity=".8"><circle cx="760" cy="110" r="1.5"><animate attributeName="cy" values="110;95;110" dur="5s" repeatCount="indefinite"/></circle><circle cx="1120" cy="330" r="2"><animate attributeName="cy" values="330;310;330" dur="6s" repeatCount="indefinite"/></circle><circle cx="870" cy="340" r="1.5"><animate attributeName="cy" values="340;320;340" dur="4s" repeatCount="indefinite"/></circle></g>
+ <rect x="64" y="58" width="4" height="286" rx="2" fill="url(#aurora)"/>
+ <text x="94" y="105" fill="#9fb4d8" font-family="ui-monospace,monospace" font-size="15" letter-spacing="5">INDEPENDENT BUILDER · WANGER ECOSYSTEM</text>
+ <text x="90" y="190" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="1">ARAZ SHIRAFKAN</text>
+ <text x="94" y="239" fill="#dbe5f5" font-family="Arial,Helvetica,sans-serif" font-size="25">Founder <tspan fill="#22d3ee">/</tspan> Software Engineer <tspan fill="#22d3ee">/</tspan> Product Architect</text>
+ <text x="96" y="286" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="15" letter-spacing="2">BUILDING USEFUL SYSTEMS, NOT JUST SHIPPING CODE.</text>
+ <path d="M94 318H610" stroke="url(#line)" stroke-width="2"/>
+ <rect x="-200" y="0" width="90" height="420" fill="#fff" opacity=".035" transform="skewX(-18)"><animate attributeName="x" values="-300;1450" dur="8s" repeatCount="indefinite"/></rect>
+ <text x="95" y="374" fill="#64748b" font-family="ui-monospace,monospace" font-size="12" letter-spacing="3">IDEATE  ·  ARCHITECT  ·  BUILD  ·  ITERATE</text>
+</g></svg>
