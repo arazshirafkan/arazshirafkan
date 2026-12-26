@@ -94,18 +94,57 @@ I choose tools based on the product's needs, not because a technology is fashion
 - **Honest release status.** Implemented, tested, deployed, and independently accepted are different milestones.
 - **Sustainable engineering.** Prefer open standards and affordable infrastructure without blocking future migration.
 
-## Connect
-
-I'm open to thoughtful conversations about product building, software engineering, architecture, and potential collaborations.
+## Let's connect
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-Arazshirafkan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Arazshirafkan@gmail.com)
-[![X](https://img.shields.io/badge/X-%40Arazshirafkan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Arazshirafkan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arazshirafkan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Arazshirafkan/)
-[![GitHub](https://img.shields.io/badge/GitHub-arazshirafkan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arazshirafkan)
+**Have an idea, a product challenge, or a collaboration in mind?**  
+I'm always interested in thoughtful conversations around building useful products, engineering, and technology.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="mailto:Arazshirafkan@gmail.com">
+        <img src="https://img.shields.io/badge/EMAIL-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Araz" />
+      </a><br/>
+      <strong>Direct contact</strong><br/>
+      <sub>For enquiries and collaboration</sub><br/>
+      <a href="mailto:Arazshirafkan@gmail.com">Arazshirafkan@gmail.com</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/in/Arazshirafkan/">
+        <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+      </a><br/>
+      <strong>Professional network</strong><br/>
+      <sub>For professional connections</sub><br/>
+      <a href="https://www.linkedin.com/in/Arazshirafkan/">Araz Shirafkan</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://x.com/Arazshirafkan">
+        <img src="https://img.shields.io/badge/X-Follow%20the%20conversation-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" />
+      </a><br/>
+      <strong>Updates &amp; ideas</strong><br/>
+      <sub>Notes, thoughts, and conversations</sub><br/>
+      <a href="https://x.com/Arazshirafkan">@Arazshirafkan</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/arazshirafkan">
+        <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" />
+      </a><br/>
+      <strong>Projects &amp; code</strong><br/>
+      <sub>Repositories, experiments, and progress</sub><br/>
+      <a href="https://github.com/arazshirafkan">@arazshirafkan</a>
+    </td>
+  </tr>
+</table>
+
+<sub>For project discussions or professional enquiries, email is the most direct route.</sub>
 
 </div>
+
+---
 
 ## Explore
 
