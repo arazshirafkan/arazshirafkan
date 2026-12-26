@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="assets/profile-header.svg" alt="Araz Shirafkan — Founder, Software Engineer and Product Architect" width="100%" />
+<img src="assets/profile-header.svg" alt="Araz Shirafkan — Founder and Product Builder" width="100%" />
 
 <p>
   <strong>Founder &amp; Product Builder</strong><br/>
@@ -53,7 +53,7 @@ A selection of projects from the Wanger ecosystem. Each link leads to its source
 | [ARAZ DUO](https://github.com/arazshirafkan/Wanger-neo-game) | Bilingual local-first collection of two-player games, from board games to cooperative and party play. | Broad playable scope; final release acceptance remains in progress. |
 | [Wanger Guitar](https://github.com/arazshirafkan/Wanger-guitar) | Browser-based guitar learning, practice analysis, recording, and creative studio workflows. | Early development; not released. |
 
-More projects: [Wanger Spelling](https://github.com/arazshirafkan/Wanger-spelling) · [Wanger Travel](https://github.com/arazshirafkan/Wanger-travel) · [Wanger Build](https://github.com/arazshirafkan/Wanger-build) · [All repositories](https://github.com/arazshirafkan?tab=repositories).
+More projects: [Wanger Spelling](https://github.com/arazshirafkan/Wanger-spelling) · [Wanger Web](https://github.com/arazshirafkan/Wanger-web) · [All repositories](https://github.com/arazshirafkan?tab=repositories).
 
 ## Engineering
 
