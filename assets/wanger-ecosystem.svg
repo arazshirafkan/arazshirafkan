@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="t d">
-<title id="t">Wanger ecosystem animated architecture map</title><desc id="d">Animated hub-and-spoke map showing the Wanger ecosystem as connected independent products.</desc>
+<title id="t">Wanger ecosystem animated architecture map</title>
+<desc id="d">Animated hub-and-spoke map of Wanger product areas: Academy, Architect, MedTrack, Trading, Spelling, Bot, Security, and Python Toolkit.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset="1" stop-color="#15102c"/></linearGradient><linearGradient id="g" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect width="1100" height="330" rx="22" fill="url(#bg)"/>
 <g stroke="#64748b" stroke-opacity=".45" stroke-width="1.5" fill="none">
@@ -15,10 +16,10 @@
   <g><rect x="285" y="28" width="150" height="54" rx="12" fill="#111c35" stroke="#818cf8"/><text x="360" y="61">ARCHITECT</text></g>
   <g><rect x="665" y="28" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="740" y="61">MEDTRACK</text></g>
   <g><rect x="845" y="48" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="920" y="81">TRADING</text></g>
-  <g><rect x="105" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="180" y="261">TRAVEL</text></g>
-  <g><rect x="295" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="370" y="281">GUITAR</text></g>
-  <g><rect x="665" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="740" y="281">COUPLES</text></g>
-  <g><rect x="845" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="920" y="261">NEO GAME</text></g>
+  <g><rect x="105" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="180" y="261">SPELLING</text></g>
+  <g><rect x="295" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="370" y="281">WANGER BOT</text></g>
+  <g><rect x="665" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="740" y="281">SECURITY</text></g>
+  <g><rect x="845" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="920" y="261">PYTHON TOOLKIT</text></g>
  </g>
 </g>
 <g fill="#67e8f9" filter="url(#gl)"><circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M550 165L180 75"/></circle><circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M550 165L740 55"/></circle><circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" path="M550 165L920 255"/></circle><circle r="4"><animateMotion dur="5.5s" repeatCount="indefinite" path="M550 165L370 275"/></circle></g>
