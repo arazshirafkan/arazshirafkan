@@ -45,6 +45,15 @@ A selection of projects currently being built and improved. Open a repository to
 | [Wanger Neo Game](https://github.com/arazshirafkan/Wanger-neo-game) | A collection of two-player and social games. |
 | [Wanger Build](https://github.com/arazshirafkan/Wanger-build) | Construction-oriented software and workflow experiments. |
 
+
+<div align="center">
+
+<img src="assets/wanger-ecosystem.svg" alt="Animated map of the Wanger product ecosystem" width="100%" />
+
+<sub>One ecosystem. Independent products. Shared engineering principles.</sub>
+
+</div>
+
 > These links describe project intent, not a claim that every repository is production-ready. Development status belongs in each project's own documentation.
 
 ## Engineering toolkit
