@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="t d">
+<title id="t">Wanger ecosystem animated architecture map</title><desc id="d">Animated hub-and-spoke map showing the Wanger ecosystem as connected independent products.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset="1" stop-color="#15102c"/></linearGradient><linearGradient id="g" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1100" height="330" rx="22" fill="url(#bg)"/>
+<g stroke="#64748b" stroke-opacity=".45" stroke-width="1.5" fill="none">
+ <path d="M550 165L180 75M550 165L360 55M550 165L740 55M550 165L920 75M550 165L180 255M550 165L370 275M550 165L740 275M550 165L920 255"/>
+ <path d="M180 75L360 55L550 165L740 55L920 75" stroke-dasharray="4 9"><animate attributeName="stroke-dashoffset" values="0;-52" dur="4s" repeatCount="indefinite"/></path>
+ <path d="M180 255L370 275L550 165L740 275L920 255" stroke-dasharray="4 9"><animate attributeName="stroke-dashoffset" values="0;52" dur="4s" repeatCount="indefinite"/></path>
+</g>
+<g fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="5 13" opacity=".8"><path d="M550 165L180 75"><animate attributeName="stroke-dashoffset" values="0;-36" dur="3s" repeatCount="indefinite"/></path><path d="M550 165L920 255"><animate attributeName="stroke-dashoffset" values="0;36" dur="3s" repeatCount="indefinite"/></path><path d="M550 165L740 55"><animate attributeName="stroke-dashoffset" values="0;-36" dur="3s" repeatCount="indefinite"/></path></g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#e2e8f0">
+ <g><rect x="440" y="112" width="220" height="106" rx="18" fill="#111c35" stroke="url(#g)" stroke-width="2"/><text x="550" y="157" font-size="29" font-weight="700">WANGER</text><text x="550" y="183" font-size="12" fill="#67e8f9" letter-spacing="3">PRODUCT ECOSYSTEM</text><rect x="432" y="104" width="236" height="122" rx="23" fill="none" stroke="#22d3ee" opacity=".3"><animate attributeName="opacity" values=".05;.55;.05" dur="3.5s" repeatCount="indefinite"/></rect></g>
+ <g font-size="15" font-weight="600">
+  <g><rect x="105" y="48" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="180" y="81">ACADEMY</text></g>
+  <g><rect x="285" y="28" width="150" height="54" rx="12" fill="#111c35" stroke="#818cf8"/><text x="360" y="61">ARCHITECT</text></g>
+  <g><rect x="665" y="28" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="740" y="61">MEDTRACK</text></g>
+  <g><rect x="845" y="48" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="920" y="81">TRADING</text></g>
+  <g><rect x="105" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="180" y="261">TRAVEL</text></g>
+  <g><rect x="295" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="370" y="281">GUITAR</text></g>
+  <g><rect x="665" y="248" width="150" height="54" rx="12" fill="#111c35" stroke="#a78bfa"/><text x="740" y="281">COUPLES</text></g>
+  <g><rect x="845" y="228" width="150" height="54" rx="12" fill="#111c35" stroke="#22d3ee"/><text x="920" y="261">NEO GAME</text></g>
+ </g>
+</g>
+<g fill="#67e8f9" filter="url(#gl)"><circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M550 165L180 75"/></circle><circle r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M550 165L740 55"/></circle><circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" path="M550 165L920 255"/></circle><circle r="4"><animateMotion dur="5.5s" repeatCount="indefinite" path="M550 165L370 275"/></circle></g>
+</svg>
