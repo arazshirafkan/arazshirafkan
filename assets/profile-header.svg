@@ -34,7 +34,7 @@
  <rect x="64" y="58" width="4" height="286" rx="2" fill="url(#aurora)"/>
  <text x="94" y="105" fill="#9fb4d8" font-family="ui-monospace,monospace" font-size="15" letter-spacing="5">INDEPENDENT BUILDER · WANGER ECOSYSTEM</text>
  <text x="90" y="190" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="1">ARAZ SHIRAFKAN</text>
- <text x="94" y="239" fill="#dbe5f5" font-family="Arial,Helvetica,sans-serif" font-size="25">Founder <tspan fill="#22d3ee">/</tspan> Software Engineer <tspan fill="#22d3ee">/</tspan> Product Architect</text>
+ <text x="94" y="239" fill="#dbe5f5" font-family="Arial,Helvetica,sans-serif" font-size="25">Founder <tspan fill="#22d3ee">/</tspan> Product Builder <tspan fill="#22d3ee">/</tspan> Systems Design</text>
  <text x="96" y="286" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="15" letter-spacing="2">BUILDING USEFUL SYSTEMS, NOT JUST SHIPPING CODE.</text>
  <path d="M94 318H610" stroke="url(#line)" stroke-width="2"/>
  <rect x="-200" y="0" width="90" height="420" fill="#fff" opacity=".035" transform="skewX(-18)"><animate attributeName="x" values="-300;1450" dur="8s" repeatCount="indefinite"/></rect>
